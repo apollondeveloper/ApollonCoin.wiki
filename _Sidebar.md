@@ -7,4 +7,9 @@
   
 [Resolving issues](https://github.com/apollondeveloper/ApollonCoin/wiki/Resolving-issues-(Linux))
 # Windows
-in progress
+[Wallet installation](https://github.com/apollondeveloper/ApollonCoin/wiki/Windows-wallet-setup)  
+  
+[Masternode setup](https://github.com/apollondeveloper/ApollonCoin/wiki/Windows-masternode-setup)
+
+# Support
+[Live support](https://github.com/apollondeveloper/ApollonCoin/wiki/Discord-support)
