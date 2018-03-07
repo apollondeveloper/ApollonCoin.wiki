@@ -5,4 +5,6 @@
   
 [Linux Masternode Setup](https://github.com/apollondeveloper/ApollonCoin/wiki/Linux-Masternode-Setup)  
   
+[Resolving issues](https://github.com/apollondeveloper/ApollonCoin/wiki/Resolving-issues-(Linux))
 # Windows
+in progress
