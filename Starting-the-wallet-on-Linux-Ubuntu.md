@@ -1,4 +1,4 @@
-# Running the wallet on Linux/Ubuntu
+# Starting the wallet on Linux/Ubuntu
 When the build process finshed, the Apollon daemon can be started with 
 
 ```
