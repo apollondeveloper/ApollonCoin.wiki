@@ -42,4 +42,4 @@ cd ApollonCoin/src
 make -f makefile.unix USE_UPNP=-
 ```
 
-**ATTENTION:** If you get the following error, „virtual memory exhausted: Cannot allocate memory“ your machine lacks physical memory. To resolve this, follow the steps in the Resolving issues chapter of this wiki, then reboot your Linux machine and reenter the previous commands.
+**ATTENTION:** If you get the following error, „virtual memory exhausted: Cannot allocate memory“ your machine lacks physical memory. To resolve this, follow the steps in the [Resolving issues](https://github.com/apollondeveloper/ApollonCoin/wiki/Resolving-issues-(Linux)) chapter of this wiki, then reboot your Linux machine and reenter the previous commands.
