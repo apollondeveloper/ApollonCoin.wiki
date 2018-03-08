@@ -6,12 +6,13 @@
 [Linux Masternode Setup](https://github.com/apollondeveloper/ApollonCoin/wiki/Linux-Masternode-Setup)  
   
 [Resolving issues](https://github.com/apollondeveloper/ApollonCoin/wiki/Resolving-issues-(Linux))
-
-[Cold storage guide (by zoldur)](https://github.com/zoldur/Apollon/blob/master/README.md)
 # Windows
 [Wallet installation](https://github.com/apollondeveloper/ApollonCoin/wiki/Windows-wallet-setup)  
   
 [Masternode setup](https://github.com/apollondeveloper/ApollonCoin/wiki/Windows-masternode-setup)
+  
+# Community contributions
+[Cold storage guide (by zoldur)](https://github.com/zoldur/Apollon/blob/master/README.md)
 
 # Support
 [Live support](https://github.com/apollondeveloper/ApollonCoin/wiki/Discord-support)
