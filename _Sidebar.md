@@ -7,7 +7,7 @@
   
 [Resolving issues](https://github.com/apollondeveloper/ApollonCoin/wiki/Resolving-issues-(Linux))
 
-Cold storage (in progress)
+[Cold storage guide (by zoldur)](https://github.com/zoldur/Apollon/blob/master/README.md)
 # Windows
 [Wallet installation](https://github.com/apollondeveloper/ApollonCoin/wiki/Windows-wallet-setup)  
   
