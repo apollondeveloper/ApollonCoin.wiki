@@ -47,7 +47,7 @@ Add the following rows to the end of the file:
 > staking=0  
 > port=12117  
 > masternode=1  
-> masternodeaddr=<your_ip_address>:12117  
+> masternodeaddr=<your_ip_address>:12116  
 > masternodeprivkey=<masternode_private_key>  
 
 Now restart the Apollon daemon again:
