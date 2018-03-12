@@ -10,7 +10,7 @@ This section describes the build process for the Apollon wallet on a typical Ubu
 Issue the following commands to update your package sources:
 
 ```
-sudo apt-get update && sudo apt-get upgrade && sudo aptget dist-upgrade -y
+sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade -y
 ```
 
 The following commands will install all required dependencies:
