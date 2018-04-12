@@ -1,18 +1,18 @@
  
 # Community contributions
-**RECOMMENDED** A fully automated script to set up a masternode with a cold Windows/OSx wallet  
-[Cold storage guide - recommended (by zoldur)](https://github.com/zoldur/Apollon/blob/master/README.md)
 
-# Linux
-[Linux VPS wallet build](https://github.com/apollondeveloper/ApollonCoin/wiki/Linux-VPS-wallet-build)  
-  
-[Starting the wallet on Linux Ubuntu](https://github.com/apollondeveloper/ApollonCoin/wiki/Starting-the-wallet-on-Linux-Ubuntu)  
-  
-[Resolving issues](https://github.com/apollondeveloper/ApollonCoin/wiki/Resolving-issues-(Linux))
-# Windows
-[Wallet installation](https://github.com/apollondeveloper/ApollonCoin/wiki/Windows-wallet-setup)  
-  
-[Masternode setup](https://github.com/apollondeveloper/ApollonCoin/wiki/Windows-masternode-setup)
+# v1.04 Upgrade Guides
+
+Note that you must upgrade both your local wallet and your masternode in order to participate on the Apollon blockchain.
+
+**[Windows Wallet Upgrade Video](https://youtu.be/umy0Ch8Uza8)**
+
+**[Mac Wallet Upgrade Video](https://youtu.be/fUoXykXxqSY)**
+
+**[Linux-based Masternode Upgrade Video](https://youtu.be/A8BcEUnuw5U)**
+
+**[Windows-based Masternode Upgrade Video](https://youtu.be/-jnBV2jqt-Q)**
+
 
 # Support
 [Live support](https://github.com/apollondeveloper/ApollonCoin/wiki/Discord-support)
