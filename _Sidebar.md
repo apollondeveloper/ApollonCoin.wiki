@@ -3,7 +3,7 @@
 
 # v1.04 Upgrade Guides
 
-Note that you must upgrade both your local wallet and your masternode in order to participate on the Apollon blockchain.
+For users that installed their masternodes and wallets before April 13th, 2018, note that you must upgrade both your local wallet and your masternode in order to participate on the Apollon blockchain.
 
 **[Windows Wallet Upgrade Video](https://youtu.be/umy0Ch8Uza8)**
 
