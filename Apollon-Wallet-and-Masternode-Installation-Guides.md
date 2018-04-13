@@ -1,4 +1,4 @@
-# Welcome to the Apollon wiki!
+# Welcome to the Apollon Wallet and Masternode Installation Guides!
 
 Here you will find a few step by step tutorials for setting up an Apollon wallet and Masternode.  
 
