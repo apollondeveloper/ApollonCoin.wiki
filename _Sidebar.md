@@ -1,6 +1,3 @@
- 
-# Community contributions
-
 # v1.04 Upgrade Guides
 
 For users that installed their masternodes and wallets before April 13th, 2018, note that you must upgrade both your local wallet and your masternode in order to participate on the Apollon blockchain.
