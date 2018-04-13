@@ -1,6 +1,4 @@
-# Welcome to the Apollon Wallet and Masternode Installation Guides!
-
-Here you will find a few step by step tutorials for setting up an Apollon wallet and Masternode.  
+Here you will find a few step by step tutorials for setting up an Apollon Wallet and Masternode.  
 
 ## Beginners:  Masternode v1.04 Setup Guide
 If you are completely new to masternodes, we suggest that you use **[fathertime100's Guide](https://github.com/fathertime100/apollon)** to setup your masternode.
